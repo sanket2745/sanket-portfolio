@@ -1,0 +1,17 @@
+export const projects = [
+  {n:'01',title:'Vehicle Predictive Maintenance AI',category:'Machine Learning / Predictive Analytics',desc:'An ML-powered predictive maintenance application that estimates equipment failure risk from industrial sensor readings, with an interactive dashboard for risk insights and prediction history.',stack:['Python','Pandas','NumPy','Scikit-learn','Random Forest','Streamlit','Joblib'],url:'https://github.com/sanket2745/vehicle-predictive-maintenance',tone:'peach',visual:'maintenance'},
+  {n:'02',title:'VisionTrack-AI',category:'Real-Time Computer Vision / Video Analytics',desc:'A real-time video analytics system for vehicle detection, classification and tracking, integrating NVIDIA DeepStream and GStreamer with a FastAPI backend and React dashboard.',stack:['Python','NVIDIA DeepStream','GStreamer','FastAPI','React','Docker','YOLOv8'],url:'https://github.com/sanket2745/VisionTrack-AI',tone:'sage',visual:'vision'},
+  {n:'03',title:'Cyber Fraud Assistant',category:'Generative AI / Retrieval-Augmented Generation',desc:'An AI-powered cybersecurity assistant using retrieval-augmented generation to provide contextual responses to cyber fraud-related questions through a vector database and LLM-powered interface.',stack:['Python','FastAPI','LangChain','OpenAI GPT-4o','ChromaDB','RAG','Docker'],url:'https://github.com/sanket2745/cyber-fraud-assistant',tone:'lavender',visual:'cyber'},
+  {n:'04',title:'Vision AI Surveillance',category:'AI / Computer Vision',desc:'An intelligent video-monitoring solution featuring person detection, face recognition, registered and unknown face identification, fire and smoke detection, and alert generation.',stack:['Python','YOLOv8','OpenCV','InsightFace','FastAPI','RTSP','Docker'],status:'Repository link to be added',tone:'sage',visual:'surveillance'},
+  {n:'05',title:'CreatorPulse',category:'AI SaaS / Full Stack Development',desc:'An AI-powered content creation platform concept for discovering trends, generating content ideas, creating voice-based drafts and managing publishing workflows.',stack:['Python','React','Node.js','Express.js','OpenAI GPT-4o','DALL·E 3','PostgreSQL','Prisma','Redis','Docker'],status:'Repository link to be added',tone:'peach',visual:'creator'},
+  {n:'06',title:'OpsPilot',category:'Agentic AI / Intelligent Automation',desc:'An agentic incident-investigation project concept designed to analyze operational issues, investigate possible root causes and assist with troubleshooting workflows.',stack:['Python','FastAPI','Agentic AI','LLMs','LangChain','PostgreSQL','React'],status:'Concept / Work in Progress',tone:'lavender',visual:'ops'}
+]
+export const skills = [
+  ['Programming',['Python','SQL','JavaScript']],
+  ['Generative AI & Agentic AI',['OpenAI GPT-4o','LangChain','RAG','ChromaDB','Prompt Engineering','LLM Integration','Agentic AI concepts']],
+  ['Machine Learning & Computer Vision',['Scikit-learn','YOLOv8','OpenCV','InsightFace','Pandas','NumPy']],
+  ['Backend Development',['FastAPI','Django','Node.js','Express.js','REST APIs']],
+  ['Frontend Development',['React.js','HTML5','CSS3','Bootstrap','Tailwind CSS']],
+  ['Databases',['PostgreSQL','MySQL','Redis']],
+  ['Tools & Platforms',['Git','GitHub','Docker','VS Code','NVIDIA DeepStream','GStreamer']]
+]
